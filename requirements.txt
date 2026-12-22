@@ -1,0 +1,12 @@
+osmnx>=2.0,<3
+geopandas>=1.0
+shapely>=2.0
+pandas
+numpy
+matplotlib
+rasterio
+folium
+mapclassify
+pyproj
+jupyter
+ipykernel
